@@ -1,10 +1,36 @@
-![Muhammad Mansy · Desktop, Mobile, Web](./assets/profile-banner.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner.png">
+  <img src="./assets/profile-banner.png" alt="Muhammad Mansy, software developer">
+</picture>
 
-I build desktop and Android tools for video and capture, and software for running stores and tracking stock.
+<h2 align="center">Windows, Android, and web development</h2>
 
-## Featured projects
+<p align="center">
+  <a href="https://github.com/muhammansy-blip/FrameQuiver">FrameQuiver</a> ·
+  <a href="https://github.com/muhammansy-blip/FrameQuiver/releases/latest">Latest release</a> ·
+  <a href="https://github.com/muhammansy-blip?tab=repositories">Repositories</a>
+</p>
 
-### FrameQuiver · Capture the moment
+## About
+
+I'm Muhammad Mansy. I build apps for capturing and editing video, utilities for Windows, and tools for running WooCommerce stores. FrameQuiver brings together the parts I enjoy most: native Windows development, hardware encoding, and controls that stay out of the way while you play.
+
+## Tech stack
+
+<p>
+  <img src="./assets/stack/cpp.png" height="32" alt="C++">
+  <img src="./assets/stack/csharp.png" height="32" alt="C# and .NET">
+  <img src="./assets/stack/win32.png" height="32" alt="Win32">
+  <img src="./assets/stack/kotlin.png" height="32" alt="Kotlin">
+  <img src="./assets/stack/powershell.png" height="32" alt="PowerShell">
+  <img src="./assets/stack/react.png" height="32" alt="React">
+  <img src="./assets/stack/woocommerce.png" height="32" alt="WooCommerce">
+</p>
+
+## Selected work
+
+### FrameQuiver · Windows game capture
 
 A Windows game recorder with hardware encoding and Instant Replay. Record a window or display, or save the last few moments using a keyboard shortcut.
 
@@ -12,7 +38,7 @@ A Windows game recorder with hardware encoding and Instant Replay. Record a wind
 
 [Explore the project](https://github.com/muhammansy-blip/FrameQuiver) · [Download the latest release](https://github.com/muhammansy-blip/FrameQuiver/releases/latest)
 
-### MotionCut · Trim frame by frame
+### MotionCut · Windows video editor
 
 A Windows video editor with a timeline for precise cuts, a portrait crop option, and high-frame-rate MP4 export.
 
@@ -65,3 +91,7 @@ Responsive portfolios, filterable galleries, and React sites with WordPress cont
 Custom category filters, product controls, and a wholesale pricing extension that shares trade prices through private links.
 
 </details>
+
+## On GitHub
+
+[Browse my repositories](https://github.com/muhammansy-blip?tab=repositories) · [Report a FrameQuiver issue](https://github.com/muhammansy-blip/FrameQuiver/issues)
