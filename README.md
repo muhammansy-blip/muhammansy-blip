@@ -1,6 +1,6 @@
 ![Muhammad Mansy · Desktop, Mobile, Web](./assets/profile-banner.png)
 
-I build Windows and Android tools for recording and editing video, and WooCommerce tools for running a store.
+I build desktop and Android tools for video and capture, and software for running stores and tracking stock.
 
 ## Featured work
 
@@ -16,8 +16,24 @@ A WooCommerce storefront for laptops and computer hardware. I work on the store 
 
 [Visit the storefront →](https://mansystock.com/)
 
-## Technical focus
+## More projects
 
-- **Windows:** C++, Win32, C#, and PowerShell for desktop apps, capture, and utilities.
-- **Android:** Kotlin, Camera2, and CameraX for camera and video workflows.
-- **Web and commerce:** WordPress, WooCommerce, and React for storefronts and inventory workflows.
+### Video and camera
+
+- **MotionCut** — A Windows editor with frame-by-frame trimming, motion blur, and high-frame-rate MP4 export.
+- **Mansy Camera Pro** — An Android camera app built with Kotlin, CameraX, and Camera2 for photography and video capture.
+
+### Windows utilities
+
+- **GameLane** — Per-app bandwidth controls and connection monitoring for gaming on Windows.
+- **Mansy Optimization** — Windows maintenance tools built with .NET and WPF, alongside standalone PowerShell scripts for disk cleanup.
+- **Remote Installer** — A tool that guides remote Windows setup through separate interfaces for the technician and the device user.
+
+### Commerce and inventory
+
+- **Stock Control** — Web and Windows inventory workflows covering serial-number stocktakes, data imports, and backups.
+- **WooCommerce extensions** — Storefront themes, category filters, and an extension for sharing wholesale prices through private links.
+
+### Websites
+
+- **Project and portfolio sites** — Responsive work showcases, filterable photo galleries, and React sites with WordPress content management.
