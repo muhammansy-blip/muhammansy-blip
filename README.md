@@ -1,6 +1,6 @@
 # Muhammad Mansy
 
-I build Windows and Android apps, with a focus on video capture, camera performance, and day-to-day tools. I also develop WooCommerce storefronts and inventory workflows.
+I build Windows and Android applications for video capture and camera workflows, along with WooCommerce storefronts and inventory tools.
 
 ## Featured work
 
@@ -16,7 +16,7 @@ A WooCommerce storefront for laptops and computer hardware. My work includes the
 
 [Visit MANSY STOCK](https://mansystock.com/)
 
-## Areas I work in
+## Technical focus
 
 | Area | What I build |
 | --- | --- |
@@ -24,7 +24,3 @@ A WooCommerce storefront for laptops and computer hardware. My work includes the
 | Android | Camera interfaces, video recording, and device performance testing |
 | Web and commerce | WooCommerce storefronts, custom plugins, and responsive websites |
 | Business software | Inventory management, wholesale pricing, and stock workflows |
-
-## بالعربي
-
-أنا محمد منسي. بطوّر تطبيقات ويندوز وأندرويد، خصوصًا أدوات تسجيل الألعاب والفيديو وتطبيقات الكاميرا. وبشتغل كمان على متاجر WooCommerce وأنظمة إدارة المخزون.
