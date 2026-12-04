@@ -25,25 +25,8 @@ A Windows video editor with a timeline for precise cuts, a portrait crop option,
 
 </details>
 
-### Mansy Camera Pro · From viewfinder to capture
-
-An Android camera app built with Kotlin, CameraX, and Camera2. Photo, video, and Night modes share quick controls for framing, focus, exposure, and color.
-
-<p align="center">
-  <img src="./assets/mansy-camera-tools.webp" width="252" alt="Mansy Camera Pro quick tools for grid, focus lock, HDR, tone, and saturation">
-  <img src="./assets/mansy-camera-saturation.webp" width="252" alt="Mansy Camera Pro live saturation control over an emulator test scene">
-</p>
-
 ## More work
 
-<details>
-<summary><strong>MANSY STOCK</strong> · WooCommerce storefront</summary>
-
-[![MANSY STOCK storefront homepage with category navigation and laptop offers](./assets/mansy-stock.webp)](https://mansystock.com/)
-
-I work on the store theme, product controls, and catalog navigation. [Visit the storefront](https://mansystock.com/).
-
-</details>
 <details>
 <summary><strong>GameLane</strong> · Network diagnostics for Windows</summary>
 
@@ -58,14 +41,6 @@ Per-app bandwidth controls, game modes, and connection monitoring.
 ![Mansy Optimization’s privacy controls, with compatibility and change details](./assets/mansy-optimization.webp)
 
 .NET and WPF utilities for reviewing system changes, plus PowerShell tools for disk cleanup.
-
-</details>
-<details>
-<summary><strong>Stock Control</strong> · Inventory and stocktakes</summary>
-
-![Stock Control inventory screen populated with sample data](./assets/stock-control.webp)
-
-Web and Windows workflows for serial-number stocktakes, data imports, and backups. The screenshot uses test data.
 
 </details>
 <details>
