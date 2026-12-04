@@ -1,26 +1,23 @@
-# Muhammad Mansy
+![Muhammad Mansy · Desktop, Mobile, Web](./assets/profile-banner.png)
 
-I build Windows and Android applications for video capture and camera workflows, along with WooCommerce storefronts and inventory tools.
+I build Windows and Android tools for recording and editing video, and WooCommerce tools for running a store.
 
 ## Featured work
 
-### FrameQuiver
+### [FrameQuiver](https://github.com/muhammansy-blip/FrameQuiver)
 
-A lightweight Windows game recorder built with C++ and Win32. It uses hardware encoding and lets you save the last few moments of gameplay with Instant Replay.
+A lightweight Windows game recorder with hardware encoding and Instant Replay. Save the last moments of a game straight from your desktop.
 
-[Explore FrameQuiver](https://github.com/muhammansy-blip/FrameQuiver) · [Download the latest release](https://github.com/muhammansy-blip/FrameQuiver/releases/latest)
+[Download the latest release →](https://github.com/muhammansy-blip/FrameQuiver/releases/latest)
 
-### MANSY STOCK
+### [MANSY STOCK](https://mansystock.com/)
 
-A WooCommerce storefront for laptops and computer hardware. My work includes the store theme, product navigation, and catalog tools.
+A WooCommerce storefront for laptops and computer hardware. I work on the store theme, product navigation, and catalog tools.
 
-[Visit MANSY STOCK](https://mansystock.com/)
+[Visit the storefront →](https://mansystock.com/)
 
 ## Technical focus
 
-| Area | What I build |
-| --- | --- |
-| Windows desktop | Game capture, video editing, networking tools, and system utilities |
-| Android | Camera interfaces, video recording, and device performance testing |
-| Web and commerce | WooCommerce storefronts, custom plugins, and responsive websites |
-| Business software | Inventory management, wholesale pricing, and stock workflows |
+- **Windows:** C++, Win32, C#, and PowerShell for desktop apps, capture, and utilities.
+- **Android:** Kotlin, Camera2, and CameraX for camera and video workflows.
+- **Web and commerce:** WordPress, WooCommerce, and React for storefronts and inventory workflows.
