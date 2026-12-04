@@ -1,6 +1,7 @@
 <picture>
+  <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner-motion-light.gif">
+  <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner-motion-dark.gif">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner.png">
   <img src="./assets/profile-banner.png" alt="Muhammad Mansy, software developer">
 </picture>
 
