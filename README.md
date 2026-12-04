@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner-entrance-light.gif">
-  <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner-entrance-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-banner-light.png">
-  <img src="./assets/profile-banner.png" alt="Muhammad Mansy, software developer">
+  <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-monogram-light.gif">
+  <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-monogram-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammansy-blip/muhammansy-blip/main/assets/profile-monogram-light.png">
+  <img src="./assets/profile-monogram-dark.png" alt="Muhammad Mansy, software developer">
 </picture>
 
 <h2 align="center">Windows, Android, and web development</h2>
